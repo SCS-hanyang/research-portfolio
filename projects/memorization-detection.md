@@ -10,7 +10,7 @@ Presented as a poster at the ICML 2026 FoGen Workshop.
 
 Text-to-image diffusion models generate high-fidelity images from a text prompt, yet for certain prompts they reproduce a training image instead of generating a new one. This memorization raises privacy and copyright concerns, so it is important to detect such prompts before an image is generated.
 
-A widely used approach measures the difference between the conditional and unconditional scores, which is unusually large for memorized prompts. However, the measured value varies strongly with the initial noise, so reliable detection usually requires averaging over several denoising steps and several initial noises.
+A widely used approach measures the difference between the conditional and unconditional scores, which is unusually large for memorized prompts. However, the measured value varies strongly with the initial noise, so reliable detection usually requires averaging over several denoising steps and several initial noises. Several later methods were proposed to address these limitations, but they alleviate them only partially.
 
 ### The conditional score rises sharply near the prompt embedding
 
