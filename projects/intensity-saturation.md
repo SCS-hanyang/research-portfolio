@@ -26,9 +26,9 @@ At moderate to high noise levels, the denoiser of a trained diffusion model beha
 
 Saturated regions can thus be predicted from the initial noise alone, without running the network. Large coefficients arise mainly along the top eigenvector, which represents the overall brightness of the image, so saturation without guidance is mostly one-sided: an image has dark regions or bright regions.
 
-![Generated samples, linearity against the eigenvalue, predicted saturated regions, and the density of initial coefficients](../assets/fig1_saturation_and_linearity.png)
+![Generated samples, linearity against the eigenvalue, predicted saturated regions, and saturated area against the initial coefficient](../assets/fig1_saturation_and_linearity.png)
 
-*(a) Samples with intensity saturation. (b) The larger the eigenvalue, the more linear the relation between initial and final coefficients. (c) Saturated regions predicted from the initial noise, in red. (d) Initial coefficients along the top two eigenvectors and a random direction.*
+*(a) Samples with intensity saturation. (b) The larger the eigenvalue, the more linear the relation between initial and final coefficients. (c) Saturated regions predicted from the initial noise, in red. (d) Mean saturated area (red) against the initial coefficient along the top two eigenvectors and a random direction, with the distribution of the coefficient in gray.*
 
 ### With guidance, the coefficients grow or shrink
 
