@@ -49,3 +49,21 @@ The step needs no retraining, adds no network evaluations, and can be combined w
 ![EDM2-XXL samples with CFG, APG and CFG++, without and with the regulation step](../assets/fig7_regulation_examples.png)
 
 *Top: samples with CFG, APG and CFG++. Bottom: the same guidance methods, initial noise and class labels with the regulation step added.*
+
+### Results
+
+ECA@10 measures intensity saturation as the average image area that is saturated beyond 10% of the image, times 100. HPSv2.1 is a human preference score for image quality. Each pair of columns compares a guidance method without and with the regulation step.
+
+| Model | Metric | CFG | + ours | APG | + ours | CFG++ | + ours | Guidance interval | + ours |
+|---|---|---|---|---|---|---|---|---|---|
+| EDM2-S | ECA@10 ↓ | 8.83 | **6.26** | 2.24 | **0.84** | 9.66 | **6.82** | 3.56 | **2.10** |
+| | Precision ↑ | 0.79 | **0.80** | 0.83 | **0.84** | 0.81 | **0.82** | 0.80 | **0.81** |
+| | HPSv2.1 ↑ | 24.74 | **24.94** | 23.85 | **23.95** | 24.50 | **24.76** | 24.60 | **24.68** |
+| EDM2-XXL | ECA@10 ↓ | 3.01 | **1.47** | 1.77 | **0.61** | 3.25 | **1.63** | 2.01 | **0.94** |
+| | Precision ↑ | 0.85 | **0.87** | 0.78 | **0.79** | 0.87 | **0.88** | 0.80 | **0.81** |
+| | HPSv2.1 ↑ | 24.97 | **25.14** | 23.36 | **23.52** | 24.49 | **24.65** | 24.03 | **24.12** |
+| DiT-XL/2 | ECA@10 ↓ | 8.00 | **4.89** | 5.73 | **3.17** | 5.01 | **2.97** | 3.64 | **1.15** |
+| | Precision ↑ | 0.89 | **0.91** | 0.88 | **0.89** | 0.88 | **0.90** | 0.65 | 0.65 |
+| | HPSv2.1 ↑ | 25.62 | **26.05** | 25.03 | **25.38** | 25.72 | **25.98** | 22.47 | **22.58** |
+
+ImageNet 512×512, 50,000 images per setting. Bold marks an improvement over the same guidance method without the regulation step. The paper also reports FD-DINOv2 and recall, which change little, with a slight decrease in recall.
