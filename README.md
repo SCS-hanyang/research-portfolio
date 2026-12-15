@@ -2,7 +2,7 @@
 
 **Changsu Shin** · M.S. student, Hanyang University
 
-I study how diffusion models generate images, with a focus on the sampling dynamics that decide what a sample looks like. My recent work explains failure cases of these models, such as excessively bright or dark regions and the reproduction of training images, through quantities that can be measured early in sampling, and turns those explanations into methods that need no retraining.
+I study generative models, with a focus on diffusion models. I am interested in understanding why these models behave as they do, and in using that understanding to make them more reliable. My recent work analyses failure cases such as intensity saturation and the memorization of training data, and develops methods grounded in those analyses.
 
 [Publications and presentations](PUBLICATIONS.md) · [Project pages](projects/README.md)
 
