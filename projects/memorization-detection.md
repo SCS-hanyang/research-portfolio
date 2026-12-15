@@ -2,7 +2,7 @@
 
 **ICLR 2027, under review.** Changsu Shin, Jinseong Park, Sungyoon Lee. Hanyang University.
 
-[Back to portfolio](../README.md) · [Code](https://github.com/SCS-hanyang/Condition_Jacobian_Memorization_Detection) · [Publications and presentations](../PUBLICATIONS.md)
+[Back to portfolio](../README.md) · [Code](https://github.com/SCS-hanyang/condition-jacobian-memorization-detection) · [Publications and presentations](../PUBLICATIONS.md)
 
 Presented as a poster at the ICML 2026 FoGen Workshop.
 

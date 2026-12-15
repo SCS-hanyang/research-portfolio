@@ -17,7 +17,7 @@ Earlier presentations of this work:
 - Global Information and Telecommunication Workshop (GITW) 2026, Waseda University, Japan. Oral presentation, December 5, 2026.
 - Korean Artificial Intelligence Association Fall Conference 2026 (한국인공지능학회 추계학술대회). Poster presentation.
 
-[Project page](projects/intensity-saturation.md) · [Code](https://github.com/SCS-hanyang/Intensity_Saturation)
+[Project page](projects/intensity-saturation.md) · [Code](https://github.com/SCS-hanyang/intensity-saturation)
 
 ### Memorization Detection in Diffusion Models via Text Embedding Interpolation
 
@@ -31,7 +31,7 @@ Earlier presentation of this work:
 
 - ICML 2026 FoGen Workshop. Poster presentation.
 
-[Project page](projects/memorization-detection.md) · [Code](https://github.com/SCS-hanyang/Condition_Jacobian_Memorization_Detection)
+[Project page](projects/memorization-detection.md) · [Code](https://github.com/SCS-hanyang/condition-jacobian-memorization-detection)
 
 ## Presentations
 

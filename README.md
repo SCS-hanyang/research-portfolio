@@ -16,7 +16,7 @@ Diffusion models often produce images in which broad regions are excessively bri
 
 The same analysis explains how classifier-free guidance changes the type and the area of saturation, and leads to a regulation step that damps only large coefficients during sampling. The step adds no network evaluations and works with CFG, APG, CFG++ and guidance interval. On ImageNet 512×512 it lowers the saturation metric ECA@10 from **8.83 to 6.26** on EDM2-S and from **3.01 to 1.47** on EDM2-XXL, with precision, HPSv2.1 and FD-DINOv2 level or better. On Stable Diffusion 3.5 Medium it lowers ECA@10 from **0.96 to 0.51**.
 
-[Project page](projects/intensity-saturation.md) · [Code](https://github.com/SCS-hanyang/Intensity_Saturation)
+[Project page](projects/intensity-saturation.md) · [Code](https://github.com/SCS-hanyang/intensity-saturation)
 
 ### Memorization Detection in Diffusion Models via Text Embedding Interpolation
 
@@ -26,7 +26,7 @@ Text-to-image diffusion models sometimes reproduce a training image for certain 
 
 We measure this rise with the condition Jacobian at the prompt embedding, at the first denoising step. With a single initial noise the detector reaches an AUC of **0.998** and a true positive rate of **0.980** at 1% false positive rate on Stable Diffusion v1.4, against 0.966 and 0.824 for the strongest baseline. It stays accurate at reduced latent resolutions, which lowers detection time on Stable Diffusion v2.0 from **1.346 s to 0.268 s** per prompt.
 
-[Project page](projects/memorization-detection.md) · [Code](https://github.com/SCS-hanyang/Condition_Jacobian_Memorization_Detection)
+[Project page](projects/memorization-detection.md) · [Code](https://github.com/SCS-hanyang/condition-jacobian-memorization-detection)
 
 ## Publications
 
