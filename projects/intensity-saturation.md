@@ -18,22 +18,21 @@ Despite being so common, the phenomenon had no name and its cause had not been i
 
 ### Intensity saturation and its cause
 
-We call this phenomenon **intensity saturation**, by analogy with sensor saturation in photography, and explain why it arises.
+We call this phenomenon **intensity saturation**, by analogy with sensor saturation in photography. We find that it arises when an image has large coefficients along the leading eigenvectors of the data covariance, which are the directions of broad brightness variation in natural images.
 
-At moderate to high noise levels, the denoiser of a trained diffusion model behaves almost linearly, so sampling can be followed separately along each eigenvector of the data covariance. We show that along the leading eigenvectors, those with the largest eigenvalues, the coefficient of the final image remains approximately a linear function of its value in the initial noise. These eigenvectors represent broad brightness variations in natural images. An initial noise with a large coefficient along them therefore gives an image with a large coefficient, and a broad region of that image becomes too bright or too dark.
+### Without guidance, the initial noise makes these coefficients large
 
-Saturation is thus already decided to a large extent by the initial noise. Saturated regions can even be predicted from the initial noise alone, without running the network.
+At moderate to high noise levels, the denoiser of a trained diffusion model behaves almost linearly. We show that, as a result, the coefficient of the final image along each leading eigenvector remains approximately a linear function of its value in the initial noise. An initial noise that happens to have a large coefficient along these eigenvectors therefore gives an image with a large coefficient, and a broad region of that image becomes too bright or too dark.
+
+Saturated regions can thus be predicted from the initial noise alone, without running the network. Large coefficients arise mainly along the top eigenvector, which represents the overall brightness of the image, so saturation without guidance is mostly one-sided: an image has dark regions or bright regions.
 
 ![Generated samples, linearity against the eigenvalue, predicted saturated regions, and the density of initial coefficients](../assets/fig1_saturation_and_linearity.png)
 
 *(a) Samples with intensity saturation. (b) The larger the eigenvalue, the more linear the relation between initial and final coefficients. (c) Saturated regions predicted from the initial noise, in red. (d) Initial coefficients along the top two eigenvectors and a random direction.*
 
-### How guidance changes it
+### With guidance, the coefficients grow or shrink
 
-Guidance is widely used to improve sample quality, and it changes intensity saturation in two ways.
-
-- **Without guidance**, large coefficients arise mainly along the top eigenvector, which represents the overall brightness of the image. Saturation is then mostly one-sided: an image has dark regions or bright regions.
-- **With guidance**, coefficients along several leading eigenvectors grow on average. The saturated area increases, and dark and bright regions more often appear in the same image.
+Guidance is widely used to improve sample quality. On average it enlarges the coefficients along several leading eigenvectors, so the saturated area increases, and dark and bright regions more often appear in the same image.
 
 Guidance does not increase saturation in every sample, however. A linear analysis of classifier-free guidance shows that, depending on the class and the initial noise, guidance makes the coefficients along the leading eigenvectors larger or smaller. Saturation tends to increase where they grow and to decrease where they shrink. This explains why the same guidance increases saturation in some samples and reduces it in others.
 
