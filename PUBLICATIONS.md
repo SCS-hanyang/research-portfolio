@@ -33,7 +33,7 @@ Earlier presentation of this work:
 
 [Project page](projects/memorization-detection.md) · [Code](https://github.com/SCS-hanyang/condition-jacobian-memorization-detection)
 
-## Presentations
+## Talks and Presentations
 
 | Date | Venue | Type | Title |
 |---|---|---|---|

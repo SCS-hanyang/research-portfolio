@@ -33,7 +33,7 @@ Based on this analysis, we propose a detector that measures the condition Jacobi
 - **ICLR 2027, under review:** Understanding Intensity Saturation in Diffusion Models through Data Covariance. First author.
 - **ICLR 2027, under review:** Memorization Detection in Diffusion Models via Text Embedding Interpolation. First author.
 
-## Presentations
+## Talks and Presentations
 
 - **GITW 2026, oral:** Understanding Intensity Saturation in Diffusion Models through Data Covariance. Waseda University, Japan, December 5, 2026.
 - **Korean Artificial Intelligence Association Fall Conference 2026, poster:** Understanding Intensity Saturation in Diffusion Models through Data Covariance.
