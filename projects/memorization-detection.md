@@ -65,5 +65,5 @@ Detection on Stable Diffusion v1.4 and v2.0 with a single initial noise (mean ov
 - **Robustness to the initial noise.** The standard deviation of the TPR across noises is 0.012 on SD v1.4 and 0.028 on SD v2.0, against 0.111 and 0.271 for the strongest baseline on each model.
 - **Reduced latent resolution.** On SD v2.0, reducing the latent side from 96 to 16 lowers detection time from 1.346 s to 0.268 s per prompt and peak memory from 3.393 GiB to 1.734 GiB per batch of four, with a TPR of 0.969.
 - **Matched negatives.** When each memorized prompt is paired with non-memorized prompts from the same corpus that are close in meaning or in text embedding, the AUC stays at 0.995 or above.
-- **Calibration without memorized examples.** With a threshold set on 500 non-memorized prompts only, the detector finds 99.4% of memorized prompts on SD v1.4 and 97.7% on SD v2.0.
+- **Calibration without memorized examples.** With a threshold set on 500 non-memorized prompts only, the detector finds 99.4% of memorized prompts on SD v1.4 and 97.7% on SD v2.0 when four noises are averaged.
 - **End-to-end mitigation.** Paired with an existing mitigation method on 1,735 MemBench prompts, the detector misses 13 of 7,483 memorized outputs, against 173 for the baseline with the highest recall.
