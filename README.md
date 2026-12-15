@@ -14,7 +14,7 @@ I study how diffusion models generate images, with a focus on the sampling dynam
 
 Diffusion models often produce images in which broad regions are excessively bright or dark. We call this intensity saturation and show that it arises when an image has large coefficients along the leading eigenvectors of the data covariance. Through linear analysis, we explain why these coefficients become large under the sampling dynamics, and when and how guidance makes them larger.
 
-Based on this analysis, we propose a regulation step that needs no retraining and can be combined with various guidance methods, such as CFG, APG, CFG++ and guidance interval. Under every guidance method we tested, it reduces intensity saturation and improves the quality of saturated images, while largely preserving the performance of the original guidance. It also works on Stable Diffusion 3.5, a recent model based on flow matching.
+Based on this analysis, we propose a regulation step that needs no retraining and can be combined with various guidance methods, such as CFG, APG, CFG++ and guidance interval. Under every guidance method we tested, it reduces intensity saturation and improves the quality of saturated images, while largely preserving guidance performance. It also works on Stable Diffusion 3.5, a recent model based on flow matching.
 
 [Project page](projects/intensity-saturation.md) · [Code](https://github.com/SCS-hanyang/intensity-saturation)
 
