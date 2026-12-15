@@ -52,7 +52,7 @@ The step needs no retraining, adds no network evaluations, and can be combined w
 
 ### Results
 
-ECA@10 measures intensity saturation as how large the saturated area is. HPSv2.1 is a human preference score for image quality. Each pair of columns compares a guidance method without and with the regulation step.
+ECA@10 measures intensity saturation as how large the saturated area is. HPSv2.1 is a human preference score for image quality, and FD-DINOv2 is the distance between the generated and real image distributions. Each pair of columns compares a guidance method without and with the regulation step.
 
 <table>
   <thead>
@@ -60,16 +60,19 @@ ECA@10 measures intensity saturation as how large the saturated area is. HPSv2.1
     <tr><th>Base</th><th>+&nbsp;ours</th><th>Base</th><th>+&nbsp;ours</th><th>Base</th><th>+&nbsp;ours</th><th>Base</th><th>+&nbsp;ours</th></tr>
   </thead>
   <tbody>
-    <tr><td rowspan="3" align="center"><b>EDM2-S</b></td><td>ECA@10&nbsp;↓</td><td align="center">8.83</td><td align="center"><b>6.26</b></td><td align="center">2.24</td><td align="center"><b>0.84</b></td><td align="center">9.66</td><td align="center"><b>6.82</b></td><td align="center">3.56</td><td align="center"><b>2.10</b></td></tr>
+    <tr><td rowspan="4" align="center"><b>EDM2-S</b></td><td>ECA@10&nbsp;↓</td><td align="center">8.83</td><td align="center"><b>6.26</b></td><td align="center">2.24</td><td align="center"><b>0.84</b></td><td align="center">9.66</td><td align="center"><b>6.82</b></td><td align="center">3.56</td><td align="center"><b>2.10</b></td></tr>
     <tr><td>Precision&nbsp;↑</td><td align="center">0.79</td><td align="center"><b>0.80</b></td><td align="center">0.83</td><td align="center"><b>0.84</b></td><td align="center">0.81</td><td align="center"><b>0.82</b></td><td align="center">0.80</td><td align="center"><b>0.81</b></td></tr>
     <tr><td>HPSv2.1&nbsp;↑</td><td align="center">24.74</td><td align="center"><b>24.94</b></td><td align="center">23.85</td><td align="center"><b>23.95</b></td><td align="center">24.50</td><td align="center"><b>24.76</b></td><td align="center">24.60</td><td align="center"><b>24.68</b></td></tr>
-    <tr><td rowspan="3" align="center"><b>EDM2-XXL</b></td><td>ECA@10&nbsp;↓</td><td align="center">3.01</td><td align="center"><b>1.47</b></td><td align="center">1.77</td><td align="center"><b>0.61</b></td><td align="center">3.25</td><td align="center"><b>1.63</b></td><td align="center">2.01</td><td align="center"><b>0.94</b></td></tr>
+    <tr><td>FD-DINOv2&nbsp;↓</td><td align="center">94.5</td><td align="center"><b>92.3</b></td><td align="center">66.3</td><td align="center">68.5</td><td align="center">108.0</td><td align="center"><b>102.9</b></td><td align="center">55.4</td><td align="center">55.7</td></tr>
+    <tr><td rowspan="4" align="center"><b>EDM2-XXL</b></td><td>ECA@10&nbsp;↓</td><td align="center">3.01</td><td align="center"><b>1.47</b></td><td align="center">1.77</td><td align="center"><b>0.61</b></td><td align="center">3.25</td><td align="center"><b>1.63</b></td><td align="center">2.01</td><td align="center"><b>0.94</b></td></tr>
     <tr><td>Precision&nbsp;↑</td><td align="center">0.85</td><td align="center"><b>0.87</b></td><td align="center">0.78</td><td align="center"><b>0.79</b></td><td align="center">0.87</td><td align="center"><b>0.88</b></td><td align="center">0.80</td><td align="center"><b>0.81</b></td></tr>
     <tr><td>HPSv2.1&nbsp;↑</td><td align="center">24.97</td><td align="center"><b>25.14</b></td><td align="center">23.36</td><td align="center"><b>23.52</b></td><td align="center">24.49</td><td align="center"><b>24.65</b></td><td align="center">24.03</td><td align="center"><b>24.12</b></td></tr>
-    <tr><td rowspan="3" align="center"><b>DiT-XL/2</b></td><td>ECA@10&nbsp;↓</td><td align="center">8.00</td><td align="center"><b>4.89</b></td><td align="center">5.73</td><td align="center"><b>3.17</b></td><td align="center">5.01</td><td align="center"><b>2.97</b></td><td align="center">3.64</td><td align="center"><b>1.15</b></td></tr>
+    <tr><td>FD-DINOv2&nbsp;↓</td><td align="center">32.6</td><td align="center">32.8</td><td align="center">44.7</td><td align="center">46.0</td><td align="center">50.8</td><td align="center"><b>48.7</b></td><td align="center">32.2</td><td align="center">32.2</td></tr>
+    <tr><td rowspan="4" align="center"><b>DiT-XL/2</b></td><td>ECA@10&nbsp;↓</td><td align="center">8.00</td><td align="center"><b>4.89</b></td><td align="center">5.73</td><td align="center"><b>3.17</b></td><td align="center">5.01</td><td align="center"><b>2.97</b></td><td align="center">3.64</td><td align="center"><b>1.15</b></td></tr>
     <tr><td>Precision&nbsp;↑</td><td align="center">0.89</td><td align="center"><b>0.91</b></td><td align="center">0.88</td><td align="center"><b>0.89</b></td><td align="center">0.88</td><td align="center"><b>0.90</b></td><td align="center">0.65</td><td align="center">0.65</td></tr>
     <tr><td>HPSv2.1&nbsp;↑</td><td align="center">25.62</td><td align="center"><b>26.05</b></td><td align="center">25.03</td><td align="center"><b>25.38</b></td><td align="center">25.72</td><td align="center"><b>25.98</b></td><td align="center">22.47</td><td align="center"><b>22.58</b></td></tr>
+    <tr><td>FD-DINOv2&nbsp;↓</td><td align="center">96.4</td><td align="center"><b>93.8</b></td><td align="center">64.4</td><td align="center"><b>62.2</b></td><td align="center">76.2</td><td align="center">76.6</td><td align="center">83.3</td><td align="center">85.7</td></tr>
   </tbody>
 </table>
 
-ImageNet 512×512, 50,000 images per setting. Bold marks an improvement over the same guidance method without the regulation step. The paper also reports FD-DINOv2, which improves in some settings and worsens in others, and recall, which decreases slightly.
+ImageNet 512×512, 50,000 images per setting. Bold marks an improvement over the same guidance method without the regulation step. The paper also reports recall, which decreases slightly.
