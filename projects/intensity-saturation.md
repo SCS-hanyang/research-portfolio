@@ -32,7 +32,7 @@ Saturated regions can thus be predicted from the initial noise alone, without ru
 
 ### With guidance, the coefficients grow or shrink
 
-Guidance is widely used to improve sample quality. On average it enlarges the coefficients along several leading eigenvectors, so the saturated area increases, and dark and bright regions more often appear in the same image.
+Guidance is widely used to improve sample quality. When guidance enlarges the coefficients along the leading eigenvectors on average, the saturated area increases, and when it reduces them, the saturated area decreases. Classifier-free guidance usually enlarges them along several leading eigenvectors, so dark and bright regions more often appear in the same image.
 
 Guidance does not increase saturation in every sample, however. A linear analysis of classifier-free guidance shows that, depending on the class and the initial noise, guidance makes the coefficients along the leading eigenvectors larger or smaller. Saturation tends to increase where they grow and to decrease where they shrink. This explains why the same guidance increases saturation in some samples and reduces it in others.
 
