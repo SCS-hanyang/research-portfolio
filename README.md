@@ -24,7 +24,7 @@ Based on this analysis, we propose a regulation step that needs no retraining an
 
 Text-to-image diffusion models sometimes reproduce a training image for certain prompts. We study how the conditional score changes along the interpolation from the unconditional embedding to the prompt embedding, and show that for memorized prompts it rises sharply in a narrow interval near the prompt embedding. Across the same interval, the generated image switches to the training image.
 
-Based on this analysis, we propose a detector that measures the condition Jacobian at the prompt embedding and needs only the first denoising step. With a single initial noise, it raises the true positive rate at 1% false positive rate over the strongest baseline from **0.824 to 0.980** on Stable Diffusion v1.4 and from **0.600 to 0.971** on Stable Diffusion v2.0. It also stays accurate at reduced latent resolutions, which lowers detection time and memory.
+Based on this analysis, we propose a detector that measures the condition Jacobian at the prompt embedding and needs only the first denoising step. With a single initial noise, it raises the true positive rate at 1% false positive rate over the strongest baseline from **0.824 to 0.980** on Stable Diffusion v1.4 and from **0.600 to 0.971** on Stable Diffusion v2.0. Its accuracy also varies far less across initial noises than that of the baselines. It stays accurate at reduced latent resolutions, which lowers detection time and memory.
 
 [Project page](projects/memorization-detection.md) · [Code](https://github.com/SCS-hanyang/condition-jacobian-memorization-detection)
 
