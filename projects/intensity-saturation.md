@@ -75,4 +75,4 @@ ECA@10 measures intensity saturation as how large the saturated area is. HPSv2.1
   </tbody>
 </table>
 
-ImageNet 512×512, 50,000 images per setting. Bold marks an improvement over the same guidance method without the regulation step. The paper also reports recall, which decreases slightly.
+ImageNet 512×512, 50,000 images per setting. Bold marks an improvement over the same guidance method without the regulation step. The paper also reports recall, which decreases slightly as a trade-off for the reduced intensity saturation.
