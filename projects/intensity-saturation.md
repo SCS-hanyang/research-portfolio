@@ -8,11 +8,11 @@ Presented as an oral at GITW 2026 (Waseda University, Japan) and as a poster at 
 
 ### A phenomenon seen across many papers
 
-Diffusion models generate high-quality images, yet they often produce images in which broad regions are excessively bright or dark. This is not specific to one model or one sampling method. It is visible in the example images of many papers, from the original classifier-free guidance paper to recent methods that were designed to suppress guidance artifacts.
+Diffusion models generate high-quality images, yet they often produce images in which broad regions are excessively bright or dark. It appears across models and sampling methods. Examples can be found in the figures of many papers, from the original classifier-free guidance paper to recent methods that were designed to suppress guidance artifacts.
 
 ![Example images from eight earlier papers, each showing broad regions that are almost black or almost white](../assets/prior_work_examples.png)
 
-*Examples from the figures of earlier papers. Broad near-black or near-white regions appear in all of them. Images are reproduced from the cited papers.*
+*Examples from the figures of earlier papers. Broad near-black or near-white regions appear in all of them.*
 
 Despite being so common, the phenomenon had no name and its cause had not been identified.
 
