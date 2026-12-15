@@ -46,9 +46,9 @@ The analysis suggests that intensity saturation can be reduced by reducing the c
 
 The step needs no retraining, adds no network evaluations, and can be combined with various guidance methods, such as CFG, APG, CFG++ and guidance interval. Under every guidance method we tested, it reduces intensity saturation and improves the quality of saturated images, while largely preserving guidance performance. It also works on Stable Diffusion 3.5, a recent model based on flow matching.
 
-![EDM2-XXL samples with CFG, APG and CFG++, without and with the regulation step](../assets/fig7_regulation_examples.png)
+![Samples from EDM2-XXL with CFG, APG and CFG++ and from Stable Diffusion 3.5 with CFG, without and with the regulation step](../assets/regulation_examples.png)
 
-*Top: samples with CFG, APG and CFG++. Bottom: the same guidance methods, initial noise and class labels with the regulation step added.*
+*Top: samples from EDM2-XXL with CFG, APG and CFG++, and from Stable Diffusion 3.5 with CFG. Bottom: the same guidance methods, initial noise, and class labels or prompts with the regulation step added.*
 
 ### Results
 
