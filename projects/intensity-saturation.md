@@ -24,7 +24,7 @@ We call this phenomenon **intensity saturation**, by analogy with sensor saturat
 
 At moderate to high noise levels, the denoiser of a trained diffusion model behaves almost linearly. We show that, as a result, the coefficient of the final image along each leading eigenvector remains approximately a linear function of its value in the initial noise. An initial noise that happens to have a large coefficient along these eigenvectors therefore gives an image with a large coefficient, and a broad region of that image becomes too bright or too dark.
 
-Saturated regions can thus be predicted from the initial noise alone, without running the network. Large coefficients arise mainly along the top eigenvector, which represents the overall brightness of the image, so saturation without guidance is mostly one-sided: an image has dark regions or bright regions.
+Saturated regions can thus be predicted from the initial noise alone, without running the network. Large coefficients arise mainly along the top eigenvector, which represents the overall brightness of the image, so saturation without guidance is mostly one-sided, with either dark regions or bright regions in an image.
 
 ![Generated samples, linearity against the eigenvalue, predicted saturated regions, and saturated area against the initial coefficient](../assets/fig1_saturation_and_linearity.png)
 
@@ -42,7 +42,7 @@ Guidance does not increase saturation in every sample, however. A linear analysi
 
 ### A regulation step based on the analysis
 
-The analysis points to a remedy: reduce the coefficients along the leading eigenvectors. These coefficients also carry the normal brightness structure of every image, so suppressing them altogether would hurt guidance. We therefore propose a regulation step that damps only the large coefficients during sampling and leaves the rest nearly unchanged.
+The analysis suggests that intensity saturation can be reduced by reducing the coefficients along the leading eigenvectors. These coefficients also carry the normal brightness structure of every image, so suppressing them altogether would hurt guidance. We therefore propose a regulation step that damps only the large coefficients during sampling and leaves the rest nearly unchanged.
 
 The step needs no retraining, adds no network evaluations, and can be combined with various guidance methods, such as CFG, APG, CFG++ and guidance interval. Under every guidance method we tested, it reduces intensity saturation and improves the quality of saturated images, while largely preserving guidance performance. It also works on Stable Diffusion 3.5, a recent model based on flow matching.
 
