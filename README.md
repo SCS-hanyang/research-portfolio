@@ -22,9 +22,9 @@ Based on this analysis, we propose a regulation step that needs no retraining an
 
 **ICLR 2027, under review.** First author, with Jinseong Park and Sungyoon Lee.
 
-Text-to-image diffusion models sometimes reproduce a training image for certain prompts. A common detection signal is the difference between the conditional and unconditional scores. We write this difference as a line integral along the path from the unconditional embedding to the prompt embedding, and find that for memorized prompts the conditional score rises sharply in a narrow interval near the prompt embedding. The generated image switches to the training image across the same interval.
+Text-to-image diffusion models sometimes reproduce a training image for certain prompts. We study how the conditional score changes along the interpolation from the unconditional embedding to the prompt embedding, and show that for memorized prompts it rises sharply in a narrow interval near the prompt embedding. Across the same interval, the generated image switches to the training image.
 
-We measure this rise with the condition Jacobian at the prompt embedding, at the first denoising step. With a single initial noise the detector reaches an AUC of **0.998** and a true positive rate of **0.980** at 1% false positive rate on Stable Diffusion v1.4, against 0.966 and 0.824 for the strongest baseline. It stays accurate at reduced latent resolutions, which lowers detection time on Stable Diffusion v2.0 from **1.346 s to 0.268 s** per prompt.
+Based on this analysis, we propose a detector that measures the condition Jacobian at the prompt embedding and needs only the first denoising step. With a single initial noise, it raises the true positive rate at 1% false positive rate over the strongest baseline from **0.824 to 0.980** on Stable Diffusion v1.4 and from **0.600 to 0.971** on Stable Diffusion v2.0. It also stays accurate at reduced latent resolutions, which lowers detection time and memory.
 
 [Project page](projects/memorization-detection.md) · [Code](https://github.com/SCS-hanyang/condition-jacobian-memorization-detection)
 
