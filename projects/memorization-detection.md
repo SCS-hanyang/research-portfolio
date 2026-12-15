@@ -30,7 +30,7 @@ The position of the transition depends on the type of memorization. When the who
 
 ![Rate of change, LPIPS and CLIP score along the interpolation, with generated images at three positions](../assets/fig2_transition.png)
 
-*Left: rate of change of the score, perceptual distance between neighbouring images (LPIPS), and CLIP score along the path for a non-memorized, a globally memorized and a locally memorized prompt. Right: images generated at three positions on the path for the same prompts.*
+*Images generated along the path for a non-memorized, a globally memorized and a locally memorized prompt. For memorized prompts, the image switches to the training image where the rate of change rises sharply.*
 
 ### A detector based on the analysis
 
@@ -48,14 +48,14 @@ AUC is the area under the ROC curve, and TPR is the true positive rate at 1% fal
     <tr><th>AUC&nbsp;↑</th><th>TPR&nbsp;↑</th><th>AUC&nbsp;↑</th><th>TPR&nbsp;↑</th></tr>
   </thead>
   <tbody>
-    <tr><td align="left">Ren&nbsp;et&nbsp;al.&nbsp;(2024)</td><td align="center">0.899</td><td align="center">0.263</td><td align="center">0.869</td><td align="center">0.000</td></tr>
-    <tr><td align="left">Wen&nbsp;et&nbsp;al.&nbsp;(2024)</td><td align="center">0.947</td><td align="center">0.746</td><td align="center">0.941</td><td align="center">0.576</td></tr>
-    <tr><td align="left">Hintersdorf&nbsp;et&nbsp;al.&nbsp;(2024)</td><td align="center">0.782</td><td align="center">0.363</td><td align="center">0.915</td><td align="center">0.488</td></tr>
-    <tr><td align="left">Jeon&nbsp;et&nbsp;al.&nbsp;(2025)</td><td align="center">0.966</td><td align="center">0.824</td><td align="center">0.923</td><td align="center">0.552</td></tr>
-    <tr><td align="left">Asthana&nbsp;&amp;&nbsp;Belagiannis&nbsp;(2026)</td><td align="center">0.947</td><td align="center">0.748</td><td align="center">0.946</td><td align="center">0.600</td></tr>
-    <tr><td align="left">Ours&nbsp;(condition&nbsp;Jacobian&nbsp;only)</td><td align="center">0.994</td><td align="center">0.959</td><td align="center">0.989</td><td align="center">0.874</td></tr>
-    <tr><td align="left"><b>Ours&nbsp;(joint)</b></td><td align="center"><b>0.998</b></td><td align="center"><b>0.980</b></td><td align="center"><b>0.997</b></td><td align="center"><b>0.971</b></td></tr>
+    <tr><td align="left">Ren&nbsp;et&nbsp;al.&nbsp;(2024)</td><td align="center">0.899&nbsp;±&nbsp;0.018</td><td align="center">0.263&nbsp;±&nbsp;0.056</td><td align="center">0.869&nbsp;±&nbsp;0.011</td><td align="center">0.000&nbsp;±&nbsp;0.001</td></tr>
+    <tr><td align="left">Wen&nbsp;et&nbsp;al.&nbsp;(2024)</td><td align="center">0.947&nbsp;±&nbsp;0.032</td><td align="center">0.746&nbsp;±&nbsp;0.133</td><td align="center">0.941&nbsp;±&nbsp;0.034</td><td align="center">0.576&nbsp;±&nbsp;0.270</td></tr>
+    <tr><td align="left">Hintersdorf&nbsp;et&nbsp;al.&nbsp;(2024)</td><td align="center">0.782&nbsp;±&nbsp;0.013</td><td align="center">0.363&nbsp;±&nbsp;0.025</td><td align="center">0.915&nbsp;±&nbsp;0.011</td><td align="center">0.488&nbsp;±&nbsp;0.069</td></tr>
+    <tr><td align="left">Jeon&nbsp;et&nbsp;al.&nbsp;(2025)</td><td align="center">0.966&nbsp;±&nbsp;0.032</td><td align="center">0.824&nbsp;±&nbsp;0.111</td><td align="center">0.923&nbsp;±&nbsp;0.078</td><td align="center">0.552&nbsp;±&nbsp;0.273</td></tr>
+    <tr><td align="left">Asthana&nbsp;&amp;&nbsp;Belagiannis&nbsp;(2026)</td><td align="center">0.947&nbsp;±&nbsp;0.032</td><td align="center">0.748&nbsp;±&nbsp;0.134</td><td align="center">0.946&nbsp;±&nbsp;0.033</td><td align="center">0.600&nbsp;±&nbsp;0.271</td></tr>
+    <tr><td align="left">Ours&nbsp;(condition&nbsp;Jacobian&nbsp;only)</td><td align="center">0.994&nbsp;±&nbsp;0.003</td><td align="center">0.959&nbsp;±&nbsp;0.028</td><td align="center">0.989&nbsp;±&nbsp;0.006</td><td align="center">0.874&nbsp;±&nbsp;0.137</td></tr>
+    <tr><td align="left"><b>Ours&nbsp;(joint)</b></td><td align="center"><b>0.998&nbsp;±&nbsp;0.001</b></td><td align="center"><b>0.980&nbsp;±&nbsp;0.012</b></td><td align="center"><b>0.997&nbsp;±&nbsp;0.003</b></td><td align="center"><b>0.971&nbsp;±&nbsp;0.028</b></td></tr>
   </tbody>
 </table>
 
-Mean over 100 initial noises. Bold marks the best result. Across initial noises, the standard deviation of the TPR is 0.012 on Stable Diffusion v1.4 and 0.028 on Stable Diffusion v2.0, against 0.111 and 0.271 for the strongest baseline on each model. Averaging four initial noises raises the TPR to 0.995 on both models.
+Mean ± standard deviation over 100 initial noises. Bold marks the best result. Averaging four initial noises raises the TPR of our joint detector to 0.995 on both models.
