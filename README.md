@@ -6,7 +6,7 @@ I study generative models, with a focus on diffusion models. I am interested in 
 
 [Publications and presentations](PUBLICATIONS.md) · [Project pages](projects/README.md)
 
-## Projects
+## Research
 
 ### Understanding Intensity Saturation in Diffusion Models through Data Covariance
 
