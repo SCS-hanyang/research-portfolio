@@ -66,4 +66,4 @@ ECA@10 measures intensity saturation as the average image area that is saturated
 | | Precision ↑ | 0.89 | **0.91** | 0.88 | **0.89** | 0.88 | **0.90** | 0.65 | 0.65 |
 | | HPSv2.1 ↑ | 25.62 | **26.05** | 25.03 | **25.38** | 25.72 | **25.98** | 22.47 | **22.58** |
 
-ImageNet 512×512, 50,000 images per setting. Bold marks an improvement over the same guidance method without the regulation step. The paper also reports FD-DINOv2 and recall, which change little, with a slight decrease in recall.
+ImageNet 512×512, 50,000 images per setting. Bold marks an improvement over the same guidance method without the regulation step. The paper also reports FD-DINOv2, which improves in some settings and worsens in others, and recall, which decreases slightly.
