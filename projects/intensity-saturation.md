@@ -52,7 +52,7 @@ The step needs no retraining, adds no network evaluations, and can be combined w
 
 ### Results
 
-ECA@10 measures intensity saturation as the average image area that is saturated beyond 10% of the image, times 100. HPSv2.1 is a human preference score for image quality. Each pair of columns compares a guidance method without and with the regulation step.
+ECA@10 measures intensity saturation as how large the saturated area is. HPSv2.1 is a human preference score for image quality. Each pair of columns compares a guidance method without and with the regulation step.
 
 <table>
   <thead>
