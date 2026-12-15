@@ -20,7 +20,7 @@ For non-memorized prompts, this rate stays roughly level over the whole path. Fo
 
 ![First-order and normalized second-order variation of the score along the interpolation for memorized and non-memorized prompts](../assets/fig1_score_variation.png)
 
-*Score variation along the interpolation at the first denoising step, over 100 memorized and 100 non-memorized prompts. Left: first-order variation on a log scale. Right: normalized second-order variation.*
+*Rate of change of the conditional score along the path from the unconditional embedding to the prompt embedding. For memorized prompts, it rises sharply near the prompt embedding.*
 
 ### The generated image switches to the training image in the same interval
 
