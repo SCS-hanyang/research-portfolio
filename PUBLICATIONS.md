@@ -6,7 +6,7 @@
 
 ### Understanding Intensity Saturation in Diffusion Models through Data Covariance
 
-**ICLR 2027. Under review. First author.**
+**ICLR 2027. First author.**
 
 Changsu Shin, Sungyoon Lee
 
@@ -21,7 +21,7 @@ Earlier presentations of this work:
 
 ### Memorization Detection in Diffusion Models via Text Embedding Interpolation
 
-**ICLR 2027. Under review. First author.**
+**ICLR 2027. First author.**
 
 Changsu Shin, Jinseong Park, Sungyoon Lee
 

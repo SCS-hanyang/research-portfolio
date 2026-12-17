@@ -1,6 +1,6 @@
 # Understanding Intensity Saturation in Diffusion Models through Data Covariance
 
-**ICLR 2027, under review.** Changsu Shin, Sungyoon Lee. Department of Artificial Intelligence, Hanyang University.
+**ICLR 2027.** Changsu Shin, Sungyoon Lee. Department of Artificial Intelligence, Hanyang University.
 
 [Back to portfolio](../README.md) · [Code](https://github.com/SCS-hanyang/intensity-saturation) · [Publications and presentations](../PUBLICATIONS.md)
 

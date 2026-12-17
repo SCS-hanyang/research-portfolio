@@ -10,7 +10,7 @@ I study generative models, with a focus on diffusion models. I am interested in 
 
 ### Understanding Intensity Saturation in Diffusion Models through Data Covariance
 
-**ICLR 2027, under review.** First author, with Sungyoon Lee.
+**ICLR 2027.** First author, with Sungyoon Lee.
 
 Diffusion models often produce images in which broad regions are excessively bright or dark. We call this intensity saturation and show that it arises when an image has large coefficients along the leading eigenvectors of the data covariance. Through linear analysis, we explain why these coefficients become large under the sampling dynamics, and when and how guidance makes them larger.
 
@@ -20,7 +20,7 @@ Based on this analysis, we propose a regulation step that needs no retraining an
 
 ### Memorization Detection in Diffusion Models via Text Embedding Interpolation
 
-**ICLR 2027, under review.** First author, with Jinseong Park and Sungyoon Lee.
+**ICLR 2027.** First author, with Jinseong Park and Sungyoon Lee.
 
 Text-to-image diffusion models sometimes reproduce a training image for certain prompts. We study how the conditional score changes along the interpolation from the unconditional embedding to the prompt embedding, and show that for memorized prompts it rises sharply in a narrow interval near the prompt embedding. Across the same interval, the generated image switches to the training image.
 
@@ -30,8 +30,8 @@ Based on this analysis, we propose a detector that measures the condition Jacobi
 
 ## Publications
 
-- **ICLR 2027, under review:** Understanding Intensity Saturation in Diffusion Models through Data Covariance. First author.
-- **ICLR 2027, under review:** Memorization Detection in Diffusion Models via Text Embedding Interpolation. First author.
+- **ICLR 2027:** Understanding Intensity Saturation in Diffusion Models through Data Covariance. First author.
+- **ICLR 2027:** Memorization Detection in Diffusion Models via Text Embedding Interpolation. First author.
 
 ## Talks and Presentations
 
@@ -40,5 +40,3 @@ Based on this analysis, we propose a detector that measures the condition Jacobi
 - **ICML 2026 FoGen Workshop, poster:** Memorization Detection in Diffusion Models via Text Embedding Interpolation.
 
 [Full titles, summaries and links](PUBLICATIONS.md)
-
-The code repositories are private while the papers are under review and will be opened after the decisions.
