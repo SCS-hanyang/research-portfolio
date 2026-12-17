@@ -16,7 +16,7 @@ Diffusion models often produce images in which broad regions are excessively bri
 
 Based on this analysis, we propose a regulation step that needs no retraining and can be combined with various guidance methods, such as CFG, APG, CFG++ and guidance interval. Under every guidance method we tested, it reduces intensity saturation and improves the quality of saturated images, while largely preserving guidance performance. It also works on Stable Diffusion 3.5, a recent model based on flow matching.
 
-[Project page](projects/intensity-saturation.md) · [Code](https://github.com/SCS-hanyang/intensity-saturation)
+[Project page](projects/intensity-saturation.md) · [Paper](https://openreview.net/forum?id=IulkmLt3Qk) · [Code](https://github.com/SCS-hanyang/intensity-saturation)
 
 ### Memorization Detection in Diffusion Models via Text Embedding Interpolation
 
@@ -26,7 +26,7 @@ Text-to-image diffusion models sometimes reproduce a training image for certain 
 
 Based on this analysis, we propose a detector that measures the condition Jacobian at the prompt embedding and needs only the first denoising step. With a single initial noise, it raises the true positive rate at 1% false positive rate over the strongest baseline from **0.824 to 0.980** on Stable Diffusion v1.4 and from **0.600 to 0.971** on Stable Diffusion v2.0. Its accuracy also varies far less across initial noises than that of the baselines. It stays accurate at reduced latent resolutions, which lowers detection time and memory.
 
-[Project page](projects/memorization-detection.md) · [Code](https://github.com/SCS-hanyang/condition-jacobian-memorization-detection)
+[Project page](projects/memorization-detection.md) · [Paper](https://openreview.net/forum?id=kz4LsXfdX1) · [Code](https://github.com/SCS-hanyang/condition-jacobian-memorization-detection)
 
 ## Publications
 

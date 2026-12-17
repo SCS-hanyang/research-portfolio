@@ -2,7 +2,7 @@
 
 **ICLR 2027.** Changsu Shin, Sungyoon Lee. Department of Artificial Intelligence, Hanyang University.
 
-[Back to portfolio](../README.md) · [Code](https://github.com/SCS-hanyang/intensity-saturation) · [Publications and presentations](../PUBLICATIONS.md)
+[Back to portfolio](../README.md) · [Paper](https://openreview.net/forum?id=IulkmLt3Qk) · [Code](https://github.com/SCS-hanyang/intensity-saturation) · [Publications and presentations](../PUBLICATIONS.md)
 
 Presented as an oral at GITW 2026 (Waseda University, Japan) and as a poster at the Korean Artificial Intelligence Association Fall Conference 2026.
 
