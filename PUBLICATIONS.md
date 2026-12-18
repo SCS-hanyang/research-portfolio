@@ -6,9 +6,7 @@
 
 ### Understanding Intensity Saturation in Diffusion Models through Data Covariance
 
-**ICLR 2027. First author.**
-
-Changsu Shin, Sungyoon Lee
+**Changsu Shin**, Sungyoon Lee. *International Conference on Learning Representations (ICLR)*, 2027.
 
 Diffusion models often produce images with excessively bright or dark regions. The paper explains this intensity saturation through the linear dynamics of sampling along the leading eigenvectors of the data covariance, shows that saturated regions can be predicted from the initial noise, analyses how classifier-free guidance changes the type and the area of saturation, and proposes a regulation step that reduces excessive saturation under several guidance methods without extra network evaluations.
 
@@ -21,9 +19,7 @@ Earlier presentations of this work:
 
 ### Memorization Detection in Diffusion Models via Text Embedding Interpolation
 
-**ICLR 2027. First author.**
-
-Changsu Shin, Jinseong Park, Sungyoon Lee
+**Changsu Shin**, Jinseong Park, Sungyoon Lee. *International Conference on Learning Representations (ICLR)*, 2027.
 
 Text-to-image diffusion models can reproduce training images for certain prompts. The paper expresses the score difference used for detection as a line integral along the interpolation from the unconditional embedding to the prompt embedding, shows that memorized prompts have a sharp rise of the conditional score in a narrow interval near the prompt embedding, and detects memorization at the first denoising step through the condition Jacobian. The detector reaches state-of-the-art accuracy on Stable Diffusion v1.4 and v2.0 and stays accurate at reduced latent resolutions.
 

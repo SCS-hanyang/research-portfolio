@@ -10,7 +10,7 @@ I study generative models, with a focus on diffusion models. I am interested in 
 
 ### Understanding Intensity Saturation in Diffusion Models through Data Covariance
 
-**ICLR 2027.** First author, with Sungyoon Lee.
+**Changsu Shin**, Sungyoon Lee. *International Conference on Learning Representations (ICLR)*, 2027.
 
 Diffusion models often produce images in which broad regions are excessively bright or dark. We call this intensity saturation and show that it arises when an image has large coefficients along the leading eigenvectors of the data covariance. Through linear analysis, we explain why these coefficients become large under the sampling dynamics, and when and how guidance makes them larger.
 
@@ -20,7 +20,7 @@ Based on this analysis, we propose a regulation step that needs no retraining an
 
 ### Memorization Detection in Diffusion Models via Text Embedding Interpolation
 
-**ICLR 2027.** First author, with Jinseong Park and Sungyoon Lee.
+**Changsu Shin**, Jinseong Park, Sungyoon Lee. *International Conference on Learning Representations (ICLR)*, 2027.
 
 Text-to-image diffusion models sometimes reproduce a training image for certain prompts. We study how the conditional score changes along the interpolation from the unconditional embedding to the prompt embedding, and show that for memorized prompts it rises sharply in a narrow interval near the prompt embedding. Across the same interval, the generated image switches to the training image.
 
