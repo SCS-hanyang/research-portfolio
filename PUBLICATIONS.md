@@ -14,7 +14,7 @@ Diffusion models often produce images with excessively bright or dark regions. T
 
 Earlier presentations of this work:
 
-- Global Information and Telecommunication Workshop (GITW) 2026, Waseda University, Japan. Oral presentation, December 5, 2026.
+- Global Information and Telecommunication Workshop (GITW) 2026, Waseda University, Japan. December 5, 2026.
 - Korean Artificial Intelligence Association Fall Conference 2026 (한국인공지능학회 추계학술대회). Poster presentation.
 
 [Project page](projects/intensity-saturation.md) · [Paper](https://openreview.net/forum?id=IulkmLt3Qk) · [Code](https://github.com/SCS-hanyang/intensity-saturation)
@@ -37,6 +37,6 @@ Earlier presentation of this work:
 
 | Date | Venue | Type | Title |
 |---|---|---|---|
-| 2026.12.05 | Global Information and Telecommunication Workshop (GITW), Waseda University, Japan | Oral | Understanding Intensity Saturation in Diffusion Models through Data Covariance |
+| 2026.12.05 | Global Information and Telecommunication Workshop (GITW), Waseda University, Japan | Talk | Understanding Intensity Saturation in Diffusion Models through Data Covariance |
 | 2026 | Korean Artificial Intelligence Association Fall Conference (한국인공지능학회 추계학술대회) | Poster | Understanding Intensity Saturation in Diffusion Models through Data Covariance |
 | 2026 | ICML FoGen Workshop | Poster | Memorization Detection in Diffusion Models via Text Embedding Interpolation |
