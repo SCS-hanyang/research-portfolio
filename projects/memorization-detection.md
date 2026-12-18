@@ -1,7 +1,7 @@
 # Memorization Detection in Diffusion Models via Text Embedding Interpolation
 
 **Changsu Shin**, Jinseong Park, Sungyoon Lee. *International Conference on Learning Representations (ICLR)*, 2027.<br>
-Hanyang University
+Department of Artificial Intelligence, Hanyang University
 
 [Back to portfolio](../README.md) · [Paper](https://openreview.net/forum?id=kz4LsXfdX1) · [Code](https://github.com/SCS-hanyang/condition-jacobian-memorization-detection) · [Publications and presentations](../PUBLICATIONS.md)
 
